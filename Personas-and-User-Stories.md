@@ -1,6 +1,6 @@
 **Personas**
 - Data Enthusiast
-- Armchair expert in human psychology and behavior
+- Armchair Expert in Human Psychology and Behavior
 - Twitter Critical Redditor
 
 **User Stories**
