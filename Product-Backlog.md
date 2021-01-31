@@ -23,3 +23,5 @@
 * Word Cloud
 * MeanTweets Website
   * User stories and demos
+* Use additional data from Twitter (other than text) to inform characterizations
+* Pull queried user's image for display
