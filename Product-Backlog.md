@@ -16,6 +16,7 @@
   * hashtag usage
   * retweet count
 * Containerize application
+* Implement SSL for API
 
 ### Low Priority
 * Research scalable architecture for high availability 
