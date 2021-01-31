@@ -1,0 +1,24 @@
+# High Priority
+* MeanTweets API <> Twitter API
+  * GET request endpoint in Flask
+  * If request returns None, alert user to invalid handle, other wise return: 
+    * Tweet count
+    * Distinct word count
+    * Word usage dictionary
+* Mobile Application that consumes data from MeanTweets API GET endpoint
+* AWS hosting with persistent storage (s3)
+
+## Medium Priority
+* Purchase MeanTweets domain (meantweets.com)
+* Dynamic searchbar dropdown to autofill handles
+* Improved data processing 
+  * Sentiment Analysis
+  * hashtag usage
+  * retweet count
+* Containerize application
+
+### Low Priority
+* Research scalable architecture for high availability 
+* Word Cloud
+* MeanTweets Website
+  * User stories and demos
