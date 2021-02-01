@@ -17,6 +17,7 @@
   * retweet count
 * Containerize application
 * Implement SSL for API
+* Pull queried user's image for display
 
 ### Low Priority
 * Research scalable architecture for high availability 
@@ -24,4 +25,3 @@
 * MeanTweets Website
   * User stories and demos
 * Use additional data from Twitter (other than text) to inform characterizations
-* Pull queried user's image for display
