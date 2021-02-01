@@ -1,4 +1,12 @@
-# High Priority
+# MVP
+1. Single screen iOS application with text input field for Twitter handle input.
+2. Application returns recent (100 tweets) word usage data for the requested twitter handle, given a valid input.
+* strip stopwords
+* impactful keywords only with counts (dictionary, csv)
+* total distinct word count
+
+# Product Backlog
+### High Priority
 * MeanTweets API <> Twitter API
   * GET request endpoint in Flask
   * If request returns None, alert user to invalid handle, other wise return: 
@@ -8,7 +16,7 @@
 * Mobile Application that consumes data from MeanTweets API GET endpoint
 * AWS hosting with persistent storage (s3)
 
-## Medium Priority
+### Medium Priority
 * Purchase MeanTweets domain (meantweets.com)
 * Dynamic searchbar dropdown to autofill handles
 * Improved data processing 
