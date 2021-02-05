@@ -5,6 +5,7 @@
   "handle" : string,
   "tweet_count" : int,
   "distinct_words" : int,
+  "image": url,
   "words": [
     { 
       "word": "foo",
